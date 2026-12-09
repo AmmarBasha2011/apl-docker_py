@@ -1,20 +1,20 @@
 {
-  "name": "docker_py",
-  "package": "docker-py",
-  "version": "1.0.0",
-  "title": "مكتبة docker_py — مكتبة docker للغة APL للغة APL",
-  "description": "مكتبة docker للغة APL. كلمات عربية للغة APL تلف حزمة docker.",
-  "entry": "docker_py_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "docker-py"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "docker_py"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-docker_py"
+ "name": "docker_py",
+ "package": "docker-py",
+ "version": "1.0.0",
+ "title": "مكتبة docker_py للغة APL",
+ "description": "مكتبة docker للغة APL. كلمات عربية للغة APL تلف حزمة docker.",
+ "entry": "docker_py_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "docker-py"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "docker_py"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-docker_py"
 }
